@@ -198,8 +198,5 @@ def run_resource_centre():
     print("Good bye.")
 
 
-def tag_unused():
-    return "___never___"
-
 
 run_resource_centre()
